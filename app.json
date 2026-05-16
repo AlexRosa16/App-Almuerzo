@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Bote Almuerzo",
+    "slug": "bote-almuerzo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f6f7f2"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.hanko1607.botealmuerzo",
+      "versionCode": 1
+    },
+    "web": {},
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a50e5fc0-9da6-4990-b876-a35e92dacd1f"
+      }
+    },
+    "owner": "hanko1607"
+  }
+}
